@@ -8,8 +8,11 @@
   {% for post in posts %}
     <article class="card">
       <h2>{{ post.title }}</h2>
-      <div class="meta">{{ post.date_added|date:"Y-m-d H:i" }}</div>
+      <div class="meta">by {{ post.author.username }} &middot; {{ post.date_added|date:"Y-m-d H:i" }}</div>
       <p class="text">{{ post.text }}</p>
+      {% if user == post.author %}
+        <div class="actions"><a href="{% url 'edit_post' post.pk %}">Edit</a></div>
+      {% endif %}
     </article>
   {% endfor %}
 {% else %}
