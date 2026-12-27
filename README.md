@@ -94,13 +94,14 @@ python manage.py test blogs -v 2
 
 ## 六、GitHub 仓库地址
 
-> 待仓库推送到 GitHub 后在此填写公开地址，并确保向助教与任课教师开放只读权限：
-> `https://github.com/<your-username>/Blog`
+- 课程项目：**小项目三-Web开发**（19-1 Blog & 19-5 Protected Blog）
+- 仓库地址：<https://github.com/mw7662772-boop/project3>（公开仓库，助教与任课教师可直接访问）
 
-本地 Git 仓库已初始化并保留真实渐进提交记录（`19-1` 基础实现 → `19-5` 权限保护与迁移 → 测试、演示数据与文档）。推送命令：
+仓库已推送并保留真实渐进提交记录（`19-1` 基础实现 → `19-5` 权限保护与迁移 → 测试、演示数据与文档 → README 与报告地址更新）。克隆运行：
 
 ```bash
-git remote add origin https://github.com/<your-username>/Blog.git
-git branch -M main
-git push -u origin main
+git clone https://github.com/mw7662772-boop/project3.git
+cd project3
+python -m pip install -r requirements.txt
+python manage.py runserver
 ```
