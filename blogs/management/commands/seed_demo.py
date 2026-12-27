@@ -16,7 +16,7 @@ DEMO_USERS = [
 DEMO_POSTS = [
     ('admin', 'Welcome to Django Blog', 'This short post was created through the admin workflow.'),
     ('admin', 'Chronological order', 'Newer posts appear above older ones on the home page.'),
-    ('alice', 'Hello from Alice', 'Registered users can write and edit their own posts.'),
+    ('alice', 'Hello from Alice (edited)', 'Edited through the edit-post form; author check passed.'),
 ]
 
 
