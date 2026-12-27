@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - Django Blog{% endblock %}
+
+{% block content %}
+<h1>Latest Posts</h1>
+{% if posts %}
+  {% for post in posts %}
+    <article class="card">
+      <h2>{{ post.title }}</h2>
+      <div class="meta">{{ post.date_added|date:"Y-m-d H:i" }}</div>
+      <p class="text">{{ post.text }}</p>
+    </article>
+  {% endfor %}
+{% else %}
+  <p class="empty">No posts yet. Use the admin site or the New Post form to add one.</p>
+{% endif %}
+{% endblock %}
